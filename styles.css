@@ -1,0 +1,23 @@
+/* Projects Public theme (clean teal/slate) */
+:root {
+  --bg: #f4f7f7;
+  --text: #14282b;
+  --muted: #55707a;
+  --card-bg: #ffffff;
+  --header-bg: #ffffff;
+  --border: #d5e2e4;
+  --accent: #0e7c86;
+  --on-accent: #ffffff;
+  --focus: #f59e0b;
+  --tag-bg: #e6f2f3;
+  --tag-text: #0e7c86;
+  --notice-bg: #eef7f7;
+  --badge-bg: #f59e0b;
+  --badge-text: #14282b;
+  --star: #f59e0b;
+  --p-free-bg: #e2f4e5; --p-free-text: #1c7a2e;
+  --p-freemium-bg: #e5edfb; --p-freemium-text: #1d5fa8;
+  --p-limits-bg: #fdf1dc; --p-limits-text: #a06a00;
+  --p-trial-bg: #fbe4e2; --p-trial-text: #b3261e;
+  --p-unverified-bg: #eef0f1; --p-unverified-text: #5a6b70;
+}
